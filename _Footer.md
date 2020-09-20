@@ -1,1 +1,0 @@
-[![LinkedIn](https://180dc.org/wp-content/uploads/2020/01/Linkedin-logo-1-550x550-300x300.png)](https://www.linkedin.com/in/carl-kassebaum-703729153/)
